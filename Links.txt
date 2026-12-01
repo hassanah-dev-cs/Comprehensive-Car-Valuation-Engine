@@ -1,0 +1,8 @@
+Comprehensive Used Car Market Valuation Engine - Project Links
+================================================================
+
+Dataset (Kaggle):
+https://www.kaggle.com/datasets/qayraiseali/dataset-of-cars-detail-from-pakistan
+
+GitHub Repository:
+https://github.com/hassanah-dev-cs/Comprehensive-Used-Car-Market-Valuation-Engine-Model
